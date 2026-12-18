@@ -58,3 +58,5 @@ Choose columns with `--fields id,title,price`.
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+[Turn example workflows into testable draft client scopes](tools/scope.md)
