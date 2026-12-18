@@ -1,5 +1,8 @@
 import unittest
-from scope import scope
+if __package__:
+    from .scope import scope
+else:
+    from scope import scope
 
 
 class Offer(unittest.TestCase):
